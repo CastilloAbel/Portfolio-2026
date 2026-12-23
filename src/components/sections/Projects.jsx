@@ -1,4 +1,4 @@
-import { Github } from 'lucide-react';
+import { ExternalLink, Github } from 'lucide-react';
 import { useLang } from '../../context/LangContext';
 import { projects } from '../../data/portfolio';
 import Container from '../ui/Container';
@@ -26,18 +26,32 @@ export default function Projects() {
                 <h3 className="text-lg font-bold text-surface-900 dark:text-white">
                   {project.title}
                 </h3>
-                {project.repository && (
-                  <a
-                    href={project.repository}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${t('projects.repository')}: ${project.title}`}
-                    className="inline-flex shrink-0 items-center gap-2 rounded-xl border border-surface-200 px-3 py-2 text-xs font-medium text-surface-600 transition-colors hover:border-primary-300 hover:text-primary-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-500 dark:border-surface-700 dark:text-surface-300 dark:hover:border-primary-700 dark:hover:text-primary-400"
-                  >
-                    <Github size={15} />
-                    {t('projects.repository')}
-                  </a>
-                )}
+                <div className="flex shrink-0 flex-wrap gap-2">
+                  {project.repository && (
+                    <a
+                      href={project.repository}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${t('projects.repository')}: ${project.title}`}
+                      className="inline-flex items-center gap-2 rounded-xl border border-surface-200 px-3 py-2 text-xs font-medium text-surface-600 transition-colors hover:border-primary-300 hover:text-primary-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-500 dark:border-surface-700 dark:text-surface-300 dark:hover:border-primary-700 dark:hover:text-primary-400"
+                    >
+                      <Github size={15} />
+                      {t('projects.repository')}
+                    </a>
+                  )}
+                  {project.liveDemo && (
+                    <a
+                      href={project.liveDemo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${t('projects.liveDemo')}: ${project.title}`}
+                      className="inline-flex items-center gap-2 rounded-xl border border-surface-200 px-3 py-2 text-xs font-medium text-surface-600 transition-colors hover:border-primary-300 hover:text-primary-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-500 dark:border-surface-700 dark:text-surface-300 dark:hover:border-primary-700 dark:hover:text-primary-400"
+                    >
+                      <ExternalLink size={15} />
+                      {t('projects.liveDemo')}
+                    </a>
+                  )}
+                </div>
               </div>
 
               {/* Info Blocks */}

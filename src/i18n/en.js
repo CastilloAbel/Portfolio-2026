@@ -43,6 +43,7 @@ const en = {
     images: 'images',
     openGallery: 'Open gallery',
     repository: 'View repository',
+    liveDemo: 'View app',
     image: 'Image',
     previous: 'Previous image',
     next: 'Next image',
