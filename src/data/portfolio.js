@@ -54,6 +54,42 @@ export const techStack = {
 export const projects = {
   es: [
     {
+      title: 'A mano',
+      repository: 'https://github.com/CastilloAbel/amano',
+      liveDemo: 'https://main.d3ck0udx4egzr2.amplifyapp.com/',
+      problem:
+        'Un almacén de barrio necesitaba una plataforma privada y pensada primero para celulares que centralizara la gestión cotidiana.',
+      solution:
+        'Desarrollé una aplicación web responsiva e instalable en Android e iOS, con frontend en TypeScript, React, Vite y Tailwind CSS, backend en Python y PostgreSQL. Desplegué el backend y la base de datos en contenedores Docker sobre AWS EC2, con Traefik y certificados de Let’s Encrypt; el frontend está publicado en AWS Amplify y se conecta mediante la IP elástica de EC2.',
+      result:
+        'El equipo puede gestionar ventas y productos desde una sola plataforma accesible desde el teléfono o la computadora.',
+      tech: [
+        'Python',
+        'TypeScript',
+        'React',
+        'Vite',
+        'Tailwind CSS',
+        'PostgreSQL',
+        'Docker',
+        'AWS EC2',
+        'AWS Amplify',
+        'Traefik',
+        'Let’s Encrypt',
+      ],
+      images: [
+        {
+          src: '/evidences/amano-1.jpeg',
+          type: 'phone',
+          alt: 'Pantalla de inicio de sesión de A mano en un teléfono.',
+        },
+        {
+          src: '/evidences/amano-2.jpeg',
+          type: 'phone',
+          alt: 'Pantalla de ventas de A mano en un teléfono.',
+        },
+      ],
+    },
+    {
       title: 'FinTech Nova',
       repository: 'https://github.com/CastilloAbel/FintechNova',
       problem:
@@ -231,6 +267,42 @@ export const projects = {
     },
   ],
   en: [
+    {
+      title: 'A mano',
+      repository: 'https://github.com/CastilloAbel/amano',
+      liveDemo: 'https://main.d3ck0udx4egzr2.amplifyapp.com/',
+      problem:
+        'A neighborhood market needed a private, mobile-first platform to centralize its day-to-day operations.',
+      solution:
+        'Built a responsive web app that can be installed on Android and iOS, with a TypeScript, React, Vite and Tailwind CSS frontend, a Python backend and PostgreSQL. Deployed the backend and database in Docker containers on AWS EC2, using Traefik and Let’s Encrypt certificates; the frontend is hosted on AWS Amplify and connects through the EC2 elastic IP.',
+      result:
+        'The team can manage sales and products in one platform accessible from a phone or computer.',
+      tech: [
+        'Python',
+        'TypeScript',
+        'React',
+        'Vite',
+        'Tailwind CSS',
+        'PostgreSQL',
+        'Docker',
+        'AWS EC2',
+        'AWS Amplify',
+        'Traefik',
+        'Let’s Encrypt',
+      ],
+      images: [
+        {
+          src: '/evidences/amano-1.jpeg',
+          type: 'phone',
+          alt: 'A mano sign-in screen on a phone.',
+        },
+        {
+          src: '/evidences/amano-2.jpeg',
+          type: 'phone',
+          alt: 'A mano sales screen on a phone.',
+        },
+      ],
+    },
     {
       title: 'FinTech Nova',
       repository: 'https://github.com/CastilloAbel/FintechNova',

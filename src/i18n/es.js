@@ -43,6 +43,7 @@ const es = {
     images: 'imágenes',
     openGallery: 'Abrir galería',
     repository: 'Ver repositorio',
+    liveDemo: 'Ver aplicación',
     image: 'Imagen',
     previous: 'Imagen anterior',
     next: 'Imagen siguiente',
